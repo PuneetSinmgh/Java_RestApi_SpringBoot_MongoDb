@@ -1,0 +1,18 @@
+// User and Order Management Application
+
+User
+   - userId
+   - dob
+   - name
+
+Order
+    - oerderId
+    - userId
+    - totalPrice
+    - orderItems
+
+OrderItem
+    - idemId
+    - quantity
+    - unit price
+    - warehouse
